@@ -121,20 +121,7 @@
         padding: 15px 5px;
       }
     }
-    .resume-image {
-      width: 100%;
-      max-width: 650px;
-      height: auto;
-      border: 1px solid #454545;
-      border-radius: 5px;
-      display: block;
-      margin-top: 15px;
-      transition: transform 0.2s;
-    }
-
-    .resume-image:hover {
-      transform: scale(1.02);
-    }
+    
    
   </style>
 </head>
@@ -215,13 +202,13 @@
           <div class="project">
             <p class="green">&lt;!-- Resume Preview --&gt;</p>
 
-            <a href="Standard_Resume.jpg" target="_blank">
-              <img
-                src="Standard_Resume.jpg"
-                alt="Preview of my resume"
-                class="resume-image"
-              >
-            </a>
+            <iframe
+              src="Standard_Resume.pdf"
+              width="100%"
+              height="700px"
+              style="border: 1px solid #454545; border-radius: 5px;"
+              title="My Resume">
+            </iframe>
 
             <p class="green">// My professional resume</p>
           </div>
